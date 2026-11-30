@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T20:37:22.253Z",
+  "updated_at": "2026-11-30T08:33:02.707Z",
   "source": "https://pointercrate.com/api/v2/demons/listed/",
   "count": 150,
   "levels": [
@@ -276,74 +276,10 @@
       "imageUrl": ""
     },
     {
-      "id": 428,
-      "level_id": 4125776,
-      "name": "Silent clubstep",
-      "position": 18,
-      "verifier": "[DL] zoe",
-      "publisher": "TheRealSailent",
-      "creators": [],
-      "video": "https://www.youtube.com/watch?v=GR4OMkS3SN8",
-      "thumbnail": "https://i.ytimg.com/vi/GR4OMkS3SN8/mqdefault.jpg",
-      "audioUrl": "",
-      "song": {
-        "url": ""
-      },
-      "imageUrl": ""
-    },
-    {
-      "id": 704,
-      "level_id": 138704906,
-      "name": "Ultra Paracosm",
-      "position": 19,
-      "verifier": "[HOLA] Wity",
-      "publisher": "declanlc",
-      "creators": [],
-      "video": "https://www.youtube.com/watch?v=4V24spYQWuE",
-      "thumbnail": "https://i.ytimg.com/vi/4V24spYQWuE/mqdefault.jpg",
-      "audioUrl": "",
-      "song": {
-        "url": ""
-      },
-      "imageUrl": ""
-    },
-    {
-      "id": 680,
-      "level_id": 134942736,
-      "name": "Penumbral",
-      "position": 20,
-      "verifier": "[UFA] w3rty",
-      "publisher": "cherryteam",
-      "creators": [],
-      "video": "https://www.youtube.com/watch?v=nVHPFf13M-I",
-      "thumbnail": "https://i.ytimg.com/vi/nVHPFf13M-I/mqdefault.jpg",
-      "audioUrl": "",
-      "song": {
-        "url": ""
-      },
-      "imageUrl": ""
-    },
-    {
-      "id": 613,
-      "level_id": 114283297,
-      "name": "andromeda",
-      "position": 21,
-      "verifier": "[WBT] Taiago",
-      "publisher": "Insxne97",
-      "creators": [],
-      "video": "https://www.youtube.com/watch?v=mk3TDemdkC0",
-      "thumbnail": "https://i.ytimg.com/vi/mk3TDemdkC0/mqdefault.jpg",
-      "audioUrl": "",
-      "song": {
-        "url": ""
-      },
-      "imageUrl": ""
-    },
-    {
       "id": 696,
       "level_id": 138781722,
       "name": "KILLSTEALER",
-      "position": 22,
+      "position": 18,
       "verifier": "[ЗСУ] kloone",
       "publisher": "rynoxious",
       "creators": [],
@@ -359,12 +295,76 @@
       "id": 649,
       "level_id": 127997391,
       "name": "Subsuming Vortex",
-      "position": 23,
+      "position": 19,
       "verifier": "[TCD] Cursed",
       "publisher": "[TCD] Cursed",
       "creators": [],
       "video": "https://www.youtube.com/watch?v=0eYG1ogJpIQ",
       "thumbnail": "https://i.ytimg.com/vi/0eYG1ogJpIQ/mqdefault.jpg",
+      "audioUrl": "",
+      "song": {
+        "url": ""
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": 428,
+      "level_id": 4125776,
+      "name": "Silent clubstep",
+      "position": 20,
+      "verifier": "[DL] zoe",
+      "publisher": "TheRealSailent",
+      "creators": [],
+      "video": "https://www.youtube.com/watch?v=GR4OMkS3SN8",
+      "thumbnail": "https://i.ytimg.com/vi/GR4OMkS3SN8/mqdefault.jpg",
+      "audioUrl": "",
+      "song": {
+        "url": ""
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": 680,
+      "level_id": 134942736,
+      "name": "Penumbral",
+      "position": 21,
+      "verifier": "[UFA] w3rty",
+      "publisher": "cherryteam",
+      "creators": [],
+      "video": "https://www.youtube.com/watch?v=nVHPFf13M-I",
+      "thumbnail": "https://i.ytimg.com/vi/nVHPFf13M-I/mqdefault.jpg",
+      "audioUrl": "",
+      "song": {
+        "url": ""
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": 704,
+      "level_id": 138704906,
+      "name": "Ultra Paracosm",
+      "position": 22,
+      "verifier": "[HOLA] Wity",
+      "publisher": "declanlc",
+      "creators": [],
+      "video": "https://www.youtube.com/watch?v=4V24spYQWuE",
+      "thumbnail": "https://i.ytimg.com/vi/4V24spYQWuE/mqdefault.jpg",
+      "audioUrl": "",
+      "song": {
+        "url": ""
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": 613,
+      "level_id": 114283297,
+      "name": "andromeda",
+      "position": 23,
+      "verifier": "[WBT] Taiago",
+      "publisher": "Insxne97",
+      "creators": [],
+      "video": "https://www.youtube.com/watch?v=mk3TDemdkC0",
+      "thumbnail": "https://i.ytimg.com/vi/mk3TDemdkC0/mqdefault.jpg",
       "audioUrl": "",
       "song": {
         "url": ""
