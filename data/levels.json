@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T02:19:37.488Z",
+  "updated_at": "2026-12-02T02:46:28.460Z",
   "source": "https://pointercrate.com/api/v2/demons/listed/",
   "count": 150,
   "levels": [
@@ -1060,10 +1060,26 @@
       "imageUrl": ""
     },
     {
+      "id": 705,
+      "level_id": 143718114,
+      "name": "NervHell",
+      "position": 67,
+      "verifier": "ChopBlox",
+      "publisher": "ASVTeam",
+      "creators": [],
+      "video": "https://www.youtube.com/watch?v=1zrvPgDAoaA",
+      "thumbnail": "https://i.ytimg.com/vi/1zrvPgDAoaA/mqdefault.jpg",
+      "audioUrl": "",
+      "song": {
+        "url": ""
+      },
+      "imageUrl": ""
+    },
+    {
       "id": 587,
       "level_id": 109439644,
       "name": "KOSETSU",
-      "position": 67,
+      "position": 68,
       "verifier": "[WBT] Taiago",
       "publisher": "fwe",
       "creators": [],
@@ -1079,7 +1095,7 @@
       "id": 741,
       "level_id": 143757358,
       "name": "BLAZEIT",
-      "position": 68,
+      "position": 69,
       "verifier": "[RF] turtle",
       "publisher": "RollTheDice",
       "creators": [],
@@ -1095,7 +1111,7 @@
       "id": 667,
       "level_id": 131599104,
       "name": "Voltage",
-      "position": 69,
+      "position": 70,
       "verifier": "[OG B] maybee",
       "publisher": "ThePurgatory",
       "creators": [],
@@ -1111,28 +1127,12 @@
       "id": 673,
       "level_id": 115077305,
       "name": "NOMAD",
-      "position": 70,
+      "position": 71,
       "verifier": "Laniakea",
       "publisher": "ReeseVT",
       "creators": [],
       "video": "https://www.youtube.com/watch?v=H2TkHbEX__A",
       "thumbnail": "https://i.ytimg.com/vi/H2TkHbEX__A/mqdefault.jpg",
-      "audioUrl": "",
-      "song": {
-        "url": ""
-      },
-      "imageUrl": ""
-    },
-    {
-      "id": 705,
-      "level_id": 143718114,
-      "name": "NervHell",
-      "position": 71,
-      "verifier": "ChopBlox",
-      "publisher": "ASVTeam",
-      "creators": [],
-      "video": "https://www.youtube.com/watch?v=1zrvPgDAoaA",
-      "thumbnail": "https://i.ytimg.com/vi/1zrvPgDAoaA/mqdefault.jpg",
       "audioUrl": "",
       "song": {
         "url": ""
