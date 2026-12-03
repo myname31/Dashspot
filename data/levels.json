@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T02:46:28.460Z",
+  "updated_at": "2026-12-03T07:35:06.685Z",
   "source": "https://pointercrate.com/api/v2/demons/listed/",
   "count": 150,
   "levels": [
@@ -740,26 +740,10 @@
       "imageUrl": ""
     },
     {
-      "id": 652,
-      "level_id": 114281093,
-      "name": "CHIL",
-      "position": 47,
-      "verifier": "McCoco",
-      "publisher": "McCoco",
-      "creators": [],
-      "video": "https://www.youtube.com/watch?v=DROMiCc2ZRM",
-      "thumbnail": "https://i.ytimg.com/vi/DROMiCc2ZRM/mqdefault.jpg",
-      "audioUrl": "",
-      "song": {
-        "url": ""
-      },
-      "imageUrl": ""
-    },
-    {
       "id": 677,
       "level_id": 134541844,
       "name": "zorin",
-      "position": 48,
+      "position": 47,
       "verifier": "[미소노 미카] 구아이",
       "publisher": "태리",
       "creators": [],
@@ -775,12 +759,28 @@
       "id": 708,
       "level_id": 135148907,
       "name": "Prismline",
-      "position": 49,
+      "position": 48,
       "verifier": "Wain",
       "publisher": "ItsHarryy",
       "creators": [],
       "video": "https://www.youtube.com/watch?v=pIHOHz3i0Rw",
       "thumbnail": "https://i.ytimg.com/vi/pIHOHz3i0Rw/mqdefault.jpg",
+      "audioUrl": "",
+      "song": {
+        "url": ""
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": 652,
+      "level_id": 114281093,
+      "name": "CHIL",
+      "position": 49,
+      "verifier": "McCoco",
+      "publisher": "McCoco",
+      "creators": [],
+      "video": "https://www.youtube.com/watch?v=DROMiCc2ZRM",
+      "thumbnail": "https://i.ytimg.com/vi/DROMiCc2ZRM/mqdefault.jpg",
       "audioUrl": "",
       "song": {
         "url": ""
