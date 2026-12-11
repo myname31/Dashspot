@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:12:18.754Z",
+  "updated_at": "2026-12-11T15:15:16.945Z",
   "source": "https://pointercrate.com/api/v2/demons/listed/",
   "count": 150,
   "levels": [
@@ -1508,10 +1508,26 @@
       "imageUrl": ""
     },
     {
+      "id": 439,
+      "level_id": 82544060,
+      "name": "Mayhem",
+      "position": 95,
+      "verifier": "[DL] LordVadercraft",
+      "publisher": "[DL] LordVadercraft",
+      "creators": [],
+      "video": "https://www.youtube.com/watch?v=U6e6DD32noM",
+      "thumbnail": "https://i.ytimg.com/vi/U6e6DD32noM/mqdefault.jpg",
+      "audioUrl": "",
+      "song": {
+        "url": ""
+      },
+      "imageUrl": ""
+    },
+    {
       "id": 467,
       "level_id": 86084399,
       "name": "LIMBO",
-      "position": 95,
+      "position": 96,
       "verifier": "[1319] BUNNYGRAM",
       "publisher": "MindCap",
       "creators": [],
@@ -1527,7 +1543,7 @@
       "id": 511,
       "level_id": 62556400,
       "name": "Codependence",
-      "position": 96,
+      "position": 97,
       "verifier": "[IH82P] Pukklez",
       "publisher": "TCTeam",
       "creators": [],
@@ -1543,7 +1559,7 @@
       "id": 606,
       "level_id": 113256247,
       "name": "Collapse",
-      "position": 97,
+      "position": 98,
       "verifier": "[TSC] Nexel",
       "publisher": "[TSC] Nexel",
       "creators": [],
@@ -1559,28 +1575,12 @@
       "id": 551,
       "level_id": 94969889,
       "name": "Belladonna",
-      "position": 98,
+      "position": 99,
       "verifier": "exsii",
       "publisher": "cherryteam",
       "creators": [],
       "video": "https://www.youtube.com/watch?v=saHSgoU1JQQ",
       "thumbnail": "https://i.ytimg.com/vi/saHSgoU1JQQ/mqdefault.jpg",
-      "audioUrl": "",
-      "song": {
-        "url": ""
-      },
-      "imageUrl": ""
-    },
-    {
-      "id": 439,
-      "level_id": 82544060,
-      "name": "Mayhem",
-      "position": 99,
-      "verifier": "[DL] LordVadercraft",
-      "publisher": "[DL] LordVadercraft",
-      "creators": [],
-      "video": "https://www.youtube.com/watch?v=U6e6DD32noM",
-      "thumbnail": "https://i.ytimg.com/vi/U6e6DD32noM/mqdefault.jpg",
       "audioUrl": "",
       "song": {
         "url": ""
