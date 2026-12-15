@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:18:13.112Z",
+  "updated_at": "2026-12-15T14:00:18.163Z",
   "source": "https://pointercrate.com/api/v2/demons/listed/",
   "count": 150,
   "levels": [
@@ -460,7 +460,7 @@
       "publisher": "ryamu",
       "creators": [],
       "video": "https://www.youtube.com/watch?v=sBKR6aUorzA",
-      "thumbnail": "https://i.ytimg.com/vi/RMRBhZJrgkw/mqdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/dFhYQxKrfIo/mqdefault.jpg",
       "audioUrl": "",
       "song": {
         "url": ""
@@ -1172,10 +1172,26 @@
       "imageUrl": ""
     },
     {
+      "id": 683,
+      "level_id": 136981369,
+      "name": "Calibrate",
+      "position": 74,
+      "verifier": "Blebae",
+      "publisher": "[SARK] Bamvie",
+      "creators": [],
+      "video": "https://www.youtube.com/watch?v=6WYnZryX_mg",
+      "thumbnail": "https://i.ytimg.com/vi/6WYnZryX_mg/mqdefault.jpg",
+      "audioUrl": "",
+      "song": {
+        "url": ""
+      },
+      "imageUrl": ""
+    },
+    {
       "id": 464,
       "level_id": 85133223,
       "name": "poocubed",
-      "position": 74,
+      "position": 75,
       "verifier": "Kyasshukodo",
       "publisher": "Liisp",
       "creators": [],
@@ -1191,28 +1207,12 @@
       "id": 748,
       "level_id": 104359956,
       "name": "Hazard Duty Pay",
-      "position": 75,
+      "position": 76,
       "verifier": "[UFA] w3rty",
       "publisher": "UNBIPENTIUM",
       "creators": [],
       "video": "https://www.youtube.com/watch?v=kpbE1vJXUos",
       "thumbnail": "https://i.ytimg.com/vi/kpbE1vJXUos/mqdefault.jpg",
-      "audioUrl": "",
-      "song": {
-        "url": ""
-      },
-      "imageUrl": ""
-    },
-    {
-      "id": 683,
-      "level_id": 136981369,
-      "name": "Calibrate",
-      "position": 76,
-      "verifier": "Blebae",
-      "publisher": "[SARK] Bamvie",
-      "creators": [],
-      "video": "https://www.youtube.com/watch?v=6WYnZryX_mg",
-      "thumbnail": "https://i.ytimg.com/vi/6WYnZryX_mg/mqdefault.jpg",
       "audioUrl": "",
       "song": {
         "url": ""
