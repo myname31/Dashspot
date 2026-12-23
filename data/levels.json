@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:08:09.390Z",
+  "updated_at": "2026-12-23T23:03:59.300Z",
   "source": "https://pointercrate.com/api/v2/demons/listed/",
   "count": 150,
   "levels": [
@@ -692,15 +692,15 @@
       "imageUrl": ""
     },
     {
-      "id": 380,
-      "level_id": 27690100,
-      "name": "Slaughterhouse",
+      "id": 612,
+      "level_id": 113599729,
+      "name": "Subterminal Point",
       "position": 44,
-      "verifier": "[TCD] Doggie",
-      "publisher": "icedcave",
+      "verifier": "[ILUV] PoCle",
+      "publisher": "SyQual",
       "creators": [],
-      "video": "https://www.youtube.com/watch?v=kpcF1-QAHQc",
-      "thumbnail": "https://i.ytimg.com/vi/X2uKSNUJPWI/mqdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=h2wmRMgACH4",
+      "thumbnail": "https://i.ytimg.com/vi/h2wmRMgACH4/mqdefault.jpg",
       "audioUrl": "",
       "song": {
         "url": ""
@@ -708,15 +708,15 @@
       "imageUrl": ""
     },
     {
-      "id": 612,
-      "level_id": 113599729,
-      "name": "Subterminal Point",
+      "id": 380,
+      "level_id": 27690100,
+      "name": "Slaughterhouse",
       "position": 45,
-      "verifier": "[ILUV] PoCle",
-      "publisher": "SyQual",
+      "verifier": "[TCD] Doggie",
+      "publisher": "icedcave",
       "creators": [],
-      "video": "https://www.youtube.com/watch?v=h2wmRMgACH4",
-      "thumbnail": "https://i.ytimg.com/vi/h2wmRMgACH4/mqdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=kpcF1-QAHQc",
+      "thumbnail": "https://i.ytimg.com/vi/X2uKSNUJPWI/mqdefault.jpg",
       "audioUrl": "",
       "song": {
         "url": ""
