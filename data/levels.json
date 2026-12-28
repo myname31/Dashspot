@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:21:59.765Z",
+  "updated_at": "2026-12-28T06:46:35.021Z",
   "source": "https://pointercrate.com/api/v2/demons/listed/",
   "count": 150,
   "levels": [
@@ -1860,15 +1860,15 @@
       "imageUrl": ""
     },
     {
-      "id": 540,
-      "level_id": 95049815,
-      "name": "Climax",
+      "id": 579,
+      "level_id": 105593215,
+      "name": "ORDINARY",
       "position": 117,
-      "verifier": "Wain",
-      "publisher": "HushLC",
+      "verifier": "[WBT] wPopoff",
+      "publisher": "vit12",
       "creators": [],
-      "video": "https://www.youtube.com/watch?v=E4ppq2WeAAs",
-      "thumbnail": "https://i.ytimg.com/vi/E4ppq2WeAAs/mqdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=4QiHP3jpGnk",
+      "thumbnail": "https://i.ytimg.com/vi/4QiHP3jpGnk/mqdefault.jpg",
       "audioUrl": "",
       "song": {
         "url": ""
@@ -1876,15 +1876,15 @@
       "imageUrl": ""
     },
     {
-      "id": 579,
-      "level_id": 105593215,
-      "name": "ORDINARY",
+      "id": 540,
+      "level_id": 95049815,
+      "name": "Climax",
       "position": 118,
-      "verifier": "[WBT] wPopoff",
-      "publisher": "vit12",
+      "verifier": "Wain",
+      "publisher": "HushLC",
       "creators": [],
-      "video": "https://www.youtube.com/watch?v=4QiHP3jpGnk",
-      "thumbnail": "https://i.ytimg.com/vi/4QiHP3jpGnk/mqdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=E4ppq2WeAAs",
+      "thumbnail": "https://i.ytimg.com/vi/E4ppq2WeAAs/mqdefault.jpg",
       "audioUrl": "",
       "song": {
         "url": ""
