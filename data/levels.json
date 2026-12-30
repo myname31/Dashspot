@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:01:58.797Z",
+  "updated_at": "2026-12-30T06:38:53.548Z",
   "source": "https://pointercrate.com/api/v2/demons/listed/",
   "count": 150,
   "levels": [
@@ -1332,10 +1332,26 @@
       "imageUrl": ""
     },
     {
+      "id": 674,
+      "level_id": 83244159,
+      "name": "Stellar Night",
+      "position": 84,
+      "verifier": "Tuggy",
+      "publisher": "icedcave",
+      "creators": [],
+      "video": "https://www.youtube.com/watch?v=XpBY-eMYZTE",
+      "thumbnail": "https://i.ytimg.com/vi/XpBY-eMYZTE/mqdefault.jpg",
+      "audioUrl": "",
+      "song": {
+        "url": ""
+      },
+      "imageUrl": ""
+    },
+    {
       "id": 558,
       "level_id": 96314787,
       "name": "Deadlier Clubstep",
-      "position": 84,
+      "position": 85,
       "verifier": "Jenath",
       "publisher": "HeroZombie80",
       "creators": [],
@@ -1351,7 +1367,7 @@
       "id": 427,
       "level_id": 81139702,
       "name": "The Hallucination",
-      "position": 85,
+      "position": 86,
       "verifier": "VoTcHi",
       "publisher": "SyQual",
       "creators": [],
@@ -1367,7 +1383,7 @@
       "id": 735,
       "level_id": 130293163,
       "name": "Blooming Blossoms",
-      "position": 86,
+      "position": 87,
       "verifier": "[!MUTE] piesy",
       "publisher": "nikoberry",
       "creators": [],
@@ -1383,7 +1399,7 @@
       "id": 526,
       "level_id": 94359172,
       "name": "COMBUSTION",
-      "position": 87,
+      "position": 88,
       "verifier": "[SKWAD] Slithium",
       "publisher": "[SKWAD] Cersia",
       "creators": [],
@@ -1399,7 +1415,7 @@
       "id": 496,
       "level_id": 90477539,
       "name": "Saul Goodman",
-      "position": 88,
+      "position": 89,
       "verifier": "bloom",
       "publisher": "Renn241",
       "creators": [],
@@ -1415,7 +1431,7 @@
       "id": 750,
       "level_id": 128105257,
       "name": "garden",
-      "position": 89,
+      "position": 90,
       "verifier": "[SEREK] lus",
       "publisher": "[SKG] Madison Yuko",
       "creators": [],
@@ -1431,28 +1447,12 @@
       "id": 684,
       "level_id": 125317359,
       "name": "BRITNEY NO SCLEARS",
-      "position": 90,
+      "position": 91,
       "verifier": "[TMG] Scotchtape",
       "publisher": "wabas",
       "creators": [],
       "video": "https://www.youtube.com/watch?v=ff_mQSXwjhU",
       "thumbnail": "https://i.ytimg.com/vi/ff_mQSXwjhU/mqdefault.jpg",
-      "audioUrl": "",
-      "song": {
-        "url": ""
-      },
-      "imageUrl": ""
-    },
-    {
-      "id": 674,
-      "level_id": 83244159,
-      "name": "Stellar Night",
-      "position": 91,
-      "verifier": "Tuggy",
-      "publisher": "icedcave",
-      "creators": [],
-      "video": "https://www.youtube.com/watch?v=XpBY-eMYZTE",
-      "thumbnail": "https://i.ytimg.com/vi/XpBY-eMYZTE/mqdefault.jpg",
       "audioUrl": "",
       "song": {
         "url": ""
